@@ -69,3 +69,19 @@ A [breakdown of sections](docs/the-first-week-of-an-ise-project.md) according to
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+
+## Find Guidance with Copilot
+
+This repository includes an [engineering-standards skill](.github/skills/engineering-standards/SKILL.md)
+for Copilot clients that support repository skills. Open this checkout in a
+skill-capable client and ask for the engineering guidance you need, for example:
+
+* "What are our Python coding standards?"
+* "How should we design REST APIs?"
+* "Where is the guidance for rotating secrets in pods?"
+* "Find the technical spike template."
+
+The skill searches local Markdown files under `docs` and returns a brief summary
+with links to the best matching sources. It is read-only: it does not fetch remote
+standards, review code, or change files. Its topic map helps route requests, while
+fallback searches keep other and newly added documents discoverable.
